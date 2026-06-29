@@ -10,7 +10,7 @@ import {
   Group as GroupIcon,
   People as PeopleIcon,
   Settings as SettingsIcon,
-  AddCircleOutline as AddCircleOutlineIcon,
+  AddCircleOutlined as AddCircleOutlineIcon,
 } from '@mui/icons-material';
 
 const menuItems = [

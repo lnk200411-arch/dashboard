@@ -5,7 +5,7 @@ import Avatar from '@mui/material/Avatar';
 import AvatarGroup from '@mui/material/AvatarGroup';
 import IconButton from '@mui/material/IconButton';
 import Grid from '@mui/material/Grid';
-import { NotificationsNone as NotificationsNoneIcon, MailOutline as MailOutlineIcon, Fullscreen as FullscreenIcon } from '@mui/icons-material';
+import { NotificationsNone as NotificationsNoneIcon, Mail as MailOutlineIcon, Fullscreen as FullscreenIcon } from '@mui/icons-material';
 import Sidebar from '../components/dashboard/Sidebar';
 import HeroSection from '../components/dashboard/HeroSection';
 import QuickActions from '../components/dashboard/QuickActions';
