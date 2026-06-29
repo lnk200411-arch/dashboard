@@ -3,13 +3,15 @@ import Box from '@mui/material/Box';
 import Typography from '@mui/material/Typography';
 import Avatar from '@mui/material/Avatar';
 import Chip from '@mui/material/Chip';
-import DashboardIcon from '@mui/icons-material/Dashboard';
-import FitnessCenterIcon from '@mui/icons-material/FitnessCenter';
-import FavoriteIcon from '@mui/icons-material/Favorite';
-import GroupIcon from '@mui/icons-material/Group';
-import PeopleIcon from '@mui/icons-material/People';
-import SettingsIcon from '@mui/icons-material/Settings';
-import AddCircleOutlineIcon from '@mui/icons-material/AddCircleOutline';
+import {
+  Dashboard as DashboardIcon,
+  FitnessCenter as FitnessCenterIcon,
+  Favorite as FavoriteIcon,
+  Group as GroupIcon,
+  People as PeopleIcon,
+  Settings as SettingsIcon,
+  AddCircleOutline as AddCircleOutlineIcon,
+} from '@mui/icons-material';
 
 const menuItems = [
   { icon: <DashboardIcon />, label: 'Dashboard', active: true },

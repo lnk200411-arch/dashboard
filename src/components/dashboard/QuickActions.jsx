@@ -4,10 +4,12 @@ import Typography from '@mui/material/Typography';
 import Card from '@mui/material/Card';
 import CardContent from '@mui/material/CardContent';
 import Grid from '@mui/material/Grid';
-import DirectionsRunIcon from '@mui/icons-material/DirectionsRun';
-import DirectionsBikeIcon from '@mui/icons-material/DirectionsBike';
-import PoolIcon from '@mui/icons-material/Pool';
-import SelfImprovementIcon from '@mui/icons-material/SelfImprovement';
+import {
+  DirectionsRun as DirectionsRunIcon,
+  DirectionsBike as DirectionsBikeIcon,
+  Pool as PoolIcon,
+  SelfImprovement as SelfImprovementIcon,
+} from '@mui/icons-material';
 
 const actions = [
   { id: 1, icon: <DirectionsRunIcon />, label: 'Running', color: '#E8502A', bg: '#FFF0EB' },

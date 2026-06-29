@@ -1,8 +1,7 @@
 import * as React from 'react';
 import Box from '@mui/material/Box';
 import Typography from '@mui/material/Typography';
-import AccessTimeIcon from '@mui/icons-material/AccessTime';
-import LocalFireDepartmentIcon from '@mui/icons-material/LocalFireDepartment';
+import { AccessTime as AccessTimeIcon, LocalFireDepartment as LocalFireDepartmentIcon } from '@mui/icons-material';
 
 const workouts = [
   {
